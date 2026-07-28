@@ -1,83 +1,100 @@
-<h1 align="center">Hi, I'm Ujjale Alam 👋</h1>
+<h1 align="center">Hi 👋, I'm Ujjale Alam</h1>
 
 <p align="center">
-  <i>Self-taught programmer from Nepal, learning by building projects and documenting the journey along the way.</i>
+  <strong>Python Developer | Building NOVA AI Assistant | Learning Through Real Projects</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=python" alt="Python" />
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=git" alt="Git" />
-  </a>
-  <a href="https://github.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-  </a>
-  <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank">
-    <img src="https://skillicons.dev/icons?i=html" alt="HTML5" />
-  </a>
-  <a href="https://developer.mozilla.org/docs/Web/CSS" target="_blank">
-    <img src="https://skillicons.dev/icons?i=css" alt="CSS3" />
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" />
-  </a>
+  Self-taught programmer from Nepal who enjoys building software, solving problems, and continuously learning through hands-on development.
 </p>
 
 ---
 
-## 👋 About Me
+## 💻 Tech Stack
 
-I completed my +2 in Nepal and started learning programming through self-study and hands-on projects. Rather than relying only on tutorials, I enjoy building projects that challenge me to learn new concepts and solve practical problems.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,git,github,html,css,js,vscode" />
+</p>
 
-This GitHub profile documents my learning journey. Every repository reflects something I've learned, whether it's Python, automation, algorithms, or data analysis.
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+</p>
+
+---
+
+# 👋 About Me
+
+I'm a self-taught programmer from Nepal who enjoys building practical software to improve my programming skills.
+
+I believe the best way to learn is by building complete projects. Every repository on this GitHub profile reflects something I've learned, experimented with, or built myself.
+
+My current focus is developing **NOVA**, a modular AI assistant, while expanding my knowledge of Python, automation, data analysis, and software development.
 
 ---
 
 # 🚀 Featured Project
 
-## 🤖 NOVA AI Assistant *(Active Development)*
+# 🤖 NOVA AI Assistant *(Active Development)*
 
-NOVA is a modular AI-powered Personal Operating System that I'm building to deepen my knowledge of software engineering, artificial intelligence, automation, and system architecture through real-world development.
+NOVA is a modular AI-powered desktop assistant that I'm building to learn software engineering by creating a real-world application from the ground up.
 
-Designed with a voice-first philosophy, NOVA combines voice interaction, desktop automation, file intelligence, memory, and computer vision into a unified assistant capable of understanding and interacting with both the user and the desktop environment.
+The project is designed around a voice-first experience and combines desktop automation, memory, file search, document processing, and AI capabilities into a single assistant.
 
-### Current Features
+## Current Features
 
-- 🎤 Wake word detection & speech recognition
-- 🗣️ Natural text-to-speech responses
-- 🖥️ Desktop automation & application control
-- 🌐 Website navigation & search integration
-- 🧠 Persistent memory & fact recall
-- 📂 Intelligent file & folder search
-- 📄 PDF, Word, PowerPoint, Excel & text document support
+- 🎤 Wake word detection
+- 🗣️ Speech recognition
+- 🔊 Text-to-speech responses
+- 🖥 Desktop automation
+- 🌐 Website search and navigation
+- 📂 Intelligent file search
+- 🧠 Persistent memory
+- 📄 PDF, Word, PowerPoint, Excel and text document support
 - 🔍 SQLite Full-Text Search (FTS5)
-- 👁️ Screen capture & OCR-powered vision system *(Phase 6)*
+- 👁 OCR-based screen reading
 
-**Technologies:** `Python` • `PySide6` • `SQLite (FTS5)` • `SpeechRecognition` • `Edge-TTS` • `EasyOCR` • `PyMuPDF` • `python-docx` • `python-pptx` • `openpyxl` • `MSS` • `Pillow`
+### Technologies
+
+Python • PySide6 • SQLite • SpeechRecognition • Edge-TTS • EasyOCR • MSS • Pillow • PyMuPDF • python-docx • python-pptx • openpyxl
 
 ---
 
 # 📂 Other Projects
 
-### 📊 Family Tailoring Business Data Analysis
+## 🍕 Pizza Sales Analysis
 
-A learning project using one month of real transaction data from my family's tailoring business.
+A modular Python project that analyzes restaurant sales data using multiple related datasets.
 
-The project involved cleaning and validating manually recorded data, performing exploratory data analysis with Pandas, and creating visualizations to better understand customer and product trends.
+Project highlights:
 
-**Technologies:** `Python` • `Pandas` • `Matplotlib`
+- Data loading and validation
+- Data cleaning
+- Data merging
+- KPI generation
+- Sales analysis
+- Automated visualizations
+- Executive report generation
+
+**Technologies:** Python • Pandas • NumPy • Matplotlib
 
 ---
 
-### 🛣️ Dijkstra's Shortest Path Algorithm
+## 📊 Tailoring Business Data Analysis
 
-A beginner Python project implementing Dijkstra's algorithm for weighted graphs.
+Analyzed one month of sales records from my family's tailoring business using Python and Pandas.
 
-Building this project helped me better understand graph data structures, shortest path algorithms, and algorithmic problem-solving.
+The project involved cleaning manually recorded data, performing exploratory analysis, and creating visualizations to better understand customer and product trends.
 
-**Technology:** `Python`
+**Technologies:** Python • Pandas • Matplotlib
+
+---
+
+## 🛣 Dijkstra's Shortest Path Algorithm
+
+A Python implementation of Dijkstra's shortest path algorithm built to better understand graph algorithms and problem-solving.
 
 ---
 
@@ -86,31 +103,37 @@ Building this project helped me better understand graph data structures, shortes
 - Python
 - SQL
 - HTML, CSS & JavaScript
-- Git
-- GitHub
+- Git & GitHub
+- Data Analysis
 - Data Structures & Algorithms
 
 ---
 
 # 🎯 Current Goals
 
-- Continue improving NOVA as I learn new technologies.
-- Strengthen my understanding of software development fundamentals.
-- Build practical software through hands-on projects.
-- Keep documenting my programming journey honestly.
+- Continue developing NOVA AI Assistant
+- Build high-quality software projects
+- Expand my data analysis portfolio
+- Learn by solving real-world problems
 
 ---
 
 # 📫 Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ujjale-alam" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+
+<a href="https://github.com/UjjaleAlam">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ujjale-alam">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
 </p>
 
 ---
 
 <p align="center">
-  <i>Learning, building, and improving—one project at a time.</i>
+<i>Learning by building one project at a time.</i>
 </p>
