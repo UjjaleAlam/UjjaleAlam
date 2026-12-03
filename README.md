@@ -1,78 +1,99 @@
-<h1 align="center">Hi 👋, I'm Ujjale Alam</h1>
+# Hi, I'm Ujjale Alam
 
 <p align="center">
-  <strong>Python Developer | Building NOVA AI Assistant | Learning Through Real Projects</strong>
+  <strong>Python Developer | Software Developer | Building AI-Powered Applications</strong>
 </p>
 
 <p align="center">
-  Self-taught programmer from Nepal who enjoys building software, solving problems, and continuously learning through hands-on development.
+  Self-taught developer from Nepal who enjoys building practical software, solving problems, and learning through real-world projects.
+</p>
+
+<p align="center">
+  <a href="https://chessoryx.xyz">
+    <img src="https://img.shields.io/badge/Visit-Chessoryx.xyz-2F80ED?style=for-the-badge&logo=chessdotcom&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,html,css,js,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,html,css,git,github,vscode,sqlite,cloudflare"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Stockfish-FFFFFF?style=for-the-badge&logo=chessdotcom&logoColor=black"/>
 </p>
 
 ---
 
-# 👋 About Me
+## About Me
 
-I'm a self-taught programmer from Nepal who enjoys building practical software to improve my programming skills.
+I'm a self-taught programmer from Nepal interested in software development, artificial intelligence, automation, and data analysis.
 
-I believe the best way to learn is by building complete projects. Every repository on this GitHub profile reflects something I've learned, experimented with, or built myself.
+I believe the best way to learn programming is by building complete projects and solving practical problems.
 
-My current focus is developing **NOVA**, a modular AI assistant, while expanding my knowledge of Python, automation, data analysis, and software development.
-
----
-
-# 🚀 Featured Project
-
-# 🤖 NOVA AI Assistant *(Active Development)*
-
-NOVA is a modular AI-powered desktop assistant that I'm building to learn software engineering by creating a real-world application from the ground up.
-
-The project is designed around a voice-first experience and combines desktop automation, memory, file search, document processing, and AI capabilities into a single assistant.
-
-## Current Features
-
-- 🎤 Wake word detection
-- 🗣️ Speech recognition
-- 🔊 Text-to-speech responses
-- 🖥 Desktop automation
-- 🌐 Website search and navigation
-- 📂 Intelligent file search
-- 🧠 Persistent memory
-- 📄 PDF, Word, PowerPoint, Excel and text document support
-- 🔍 SQLite Full-Text Search (FTS5)
-- 👁 OCR-based screen reading
-
-### Technologies
-
-Python • PySide6 • SQLite • SpeechRecognition • Edge-TTS • EasyOCR • MSS • Pillow • PyMuPDF • python-docx • python-pptx • openpyxl
+I focus on turning ideas into working applications, improving my engineering skills, and understanding how software works beyond just writing code.
 
 ---
 
-# 📂 Other Projects
+## Featured Projects
 
-## 🍕 Pizza Sales Analysis
+### ♟️ Chessoryx — Online Chess Analysis Platform
 
-A modular Python project that analyzes restaurant sales data using multiple related datasets.
+**Website: [https://chessoryx.xyz](https://chessoryx.xyz)**
 
-Project highlights:
+Chessoryx is a chess analysis platform I built to help players review their games, understand mistakes, and improve their chess performance.
 
+**Features:**
+- Stockfish-powered chess analysis
+- Chess.com and Lichess game imports
+- PGN upload and import
+- Personal game library
+- Move analysis and evaluation
+- Chess performance dashboard
+- Opening explorer and opening practice
+- Chess puzzles and training features
+
+**Technologies:** React • TypeScript • TanStack Start • Vite • Stockfish • chess.js • Cloudflare Workers
+
+*The source-code repository is currently private.*
+
+---
+
+### 🤖 NOVA AI Assistant — Active Development
+
+NOVA is a modular AI-powered desktop assistant that I'm developing to explore desktop automation, voice interaction, artificial intelligence, and software engineering.
+
+The goal is to combine voice-first interaction, persistent memory, desktop control, and intelligent file search into one application.
+
+**Features and development areas:**
+- Wake word detection
+- Speech recognition
+- Text-to-speech responses
+- Desktop automation
+- Website search and navigation
+- Intelligent file search
+- Persistent memory
+- Document processing
+- SQLite Full-Text Search (FTS5)
+- OCR-based screen reading
+
+**Technologies:** Python • PySide6 • SQLite • SpeechRecognition • Edge-TTS • EasyOCR • MSS • Pillow • PyMuPDF • python-docx • python-pptx • openpyxl
+
+---
+
+### 🍕 Pizza Sales Analysis
+
+A modular Python project focused on analyzing restaurant sales data using multiple related datasets.
+
+**Project highlights:**
 - Data loading and validation
-- Data cleaning
-- Data merging
+- Data cleaning and merging
 - KPI generation
 - Sales analysis
 - Automated visualizations
@@ -82,58 +103,57 @@ Project highlights:
 
 ---
 
-## 📊 Tailoring Business Data Analysis
+### 📊 Tailoring Business Data Analysis
 
 Analyzed one month of sales records from my family's tailoring business using Python and Pandas.
 
-The project involved cleaning manually recorded data, performing exploratory analysis, and creating visualizations to better understand customer and product trends.
+The project involved cleaning manually recorded data, performing exploratory data analysis, and creating visualizations to understand customer and product trends.
 
 **Technologies:** Python • Pandas • Matplotlib
 
 ---
 
-## 🛣 Dijkstra's Shortest Path Algorithm
+### 🛣️ Dijkstra's Shortest Path Algorithm
 
-A Python implementation of Dijkstra's shortest path algorithm built to better understand graph algorithms and problem-solving.
-
----
-
-# 🌱 Currently Learning
-
-- Python
-- SQL
-- HTML, CSS & JavaScript
-- Git & GitHub
-- Data Analysis
-- Data Structures & Algorithms
+A Python implementation of Dijkstra's shortest path algorithm, developed to understand graph theory, algorithms, and problem-solving.
 
 ---
 
-# 🎯 Current Goals
+## Currently Learning
+
+- Python and advanced programming concepts
+- SQL and database management
+- Data Structures and Algorithms
+- Web development
+- Artificial Intelligence
+- Software engineering principles
+
+---
+
+## Current Goals
 
 - Continue developing NOVA AI Assistant
-- Build high-quality software projects
+- Improve and expand Chessoryx
+- Build practical software applications
+- Strengthen my programming and problem-solving skills
 - Expand my data analysis portfolio
-- Learn by solving real-world problems
 
 ---
 
-# 📫 Connect
+## Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/UjjaleAlam">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/ujjale-alam">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
+  <a href="https://github.com/UjjaleAlam">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ujjale-alam">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://chessoryx.xyz">
+    <img src="https://img.shields.io/badge/Website-Chessoryx-2F80ED?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
 </p>
 
----
-
 <p align="center">
-<i>Learning by building one project at a time.</i>
+  <i>Learning by building. Improving through experimentation.</i>
 </p>
